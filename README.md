@@ -49,7 +49,7 @@
   - [바로가기](https://sangso.hisoontory.workers.dev/)
 
 - 📜 **고등학교 한국사2 '역사 사건 사료 탐구' 작성 활동지** — 생기부 작성 연계 활동
-  - [바로가기](https://4ryo-tham9.hisoontory.workers.dev/)
+  - [바로가기](https://bepo-4ryotham9.hisoontory.workers.dev/)
 
 ### 🎬 수업 영상
 
